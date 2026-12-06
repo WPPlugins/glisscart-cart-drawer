@@ -1,0 +1,7 @@
+GlissCart - bundled asset notice
+
+Asset: assets/close-circle-svgrepo-com.svg
+Source: SVG Repo (https://www.svgrepo.com/)
+Provided by: MarkjnrStudio
+
+The plugin author supplied this SVG and reports that the SVG Repo listing marked it free to use. The asset is bundled to prevent the imported template from depending on an SVG hosted on the author's ASOFORM website. Retain the original SVG Repo listing/download record as the supporting license evidence for distribution.

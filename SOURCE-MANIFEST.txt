@@ -1,0 +1,36 @@
+GlissCart — Cart Drawer & Side Cart
+WordPress.org review candidate v0.4.4
+Proposed slug: glisscart-cart-drawer
+
+Release notes
+- Update the display name to GlissCart — Cart Drawer & Side Cart to comply with the reviewer's restriction on including WooCommerce in the display name; descriptive references to the integration remain in the body copy.
+- The plugin display name is GlissCart — Cart Drawer & Side Cart; the readme and text domain use the proposed slug glisscart-cart-drawer.
+- The template JSON keeps its layout and widget settings; its close-icon URL is blank in the package and is populated with the bundled local SVG URL during import. The template title is GlissCart Cart Drawer and the file is glisscart-cart-drawer.json.
+- The close-circle SVG is bundled locally. The template JSON stores an empty URL for its custom close icon, and the importer supplies the plugin-local asset URL in memory before import. No URL to the ASOFORM host remains in the distributed package.
+- Raw script/style blocks formerly emitted from PHP are now packaged as local JavaScript/CSS assets and enqueued with WordPress APIs. Dynamic cart, checkout, and shop URLs are passed using wp_add_inline_script().
+- Three PHP include files that only printed static inline assets (actions, checkout styling/JS, and integration styling/JS) are no longer shipped as PHP output wrappers; their executable asset bodies are now local enqueued assets. The notification PHP include retains only its server-side pending-notification cookie handler, and the core include retains its shortcode rendering/server-side markup.
+- Version 0.4.4 applies GlissCart-specific prefixes to internal PHP callbacks, option keys, transient names, WordPress error codes, and admin form action/nonce identifiers. Established public shortcode tags and ecommercecart-* frontend DOM/CSS classes remain unchanged for compatibility; the duplicate-source guard still checks legacy ecommercecart_* functions.
+-
+SHA-256 hashes for package files are listed below, excluding this manifest itself.
+de37f1f3be6aeb562add06d9d2c6bd6691c87f0972be153dcfc2694efbf98842  ASSET-LICENSES.txt
+edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6  LICENSE.txt
+8e5c467ad0021371225734c52b1b3070ad9155e4f6d4ec63c8cf338d03bdbf1f  assets/close-circle-svgrepo-com.svg
+35f94b1ca4305093cb59091968cadde35482f88fad986fc1ab3f835f856c920d  assets/glisscart-admin.css
+f494cfceb0d5eae3eece7926c8c65b1842cfc391036312ba5e69e3524268287f  assets/glisscart-cart-renderer.css
+9ab3e7600513bcd950dd5b03d7dbb1e7a543b417265ff35e6e0529a6aee36fcf  assets/glisscart-cart-renderer.js
+c4140e806a3b4950f53a628a1cc5eaee79a218ad150ea501cc17cd2cf624ac88  assets/glisscart-checkout.css
+7ee695f79e5e58871a8ea6b86cffcd9a966007ec55ac92ad1c675a79a0c1a3c9  assets/glisscart-checkout.js
+501f0be3c80193c0954180f05b0912775d449d8a93220865da3e812b852c5e39  assets/glisscart-integration.css
+2167e7389366bfe73f302bd442e54f783e916d3b1833291b1751087fb00ef8e6  assets/glisscart-integration.js
+d80eb9305d9fbbd4c73cb965d84e68b42617c2c57e9576a41c844b4cb94a7668  assets/glisscart-isolation.css
+0ed4c6ff6bc1dfbf6f8979854a7d9f1138e34c6d5edd3292ea2ce6186b290c89  assets/glisscart-isolation.js
+55ef0bc9f6e1e6e720dffd5d8651ed631a4cad01d2446149fa4d69cdddc8706a  assets/glisscart-notification.css
+2932facc1810ccc500c61506ce48cd29bc605dc0aefdd917b31ae1cb8379a07c  assets/glisscart-notification.js
+071c802460260ae11337258b4ce4e10a3f888729dc6057448f6ddfd274db5320  assets/glisscart-quantity.js
+bbf6d6126d5099bb27b1b37cc900ff1dbbed9098200586052d55ce863c9543ee  assets/glisscart-remove-item.js
+8594669a23b8ae925be9664345a530fe9731a9686cb899fd01ba18cf79d6e5b4  assets/glisscart-runtime-config.js
+84ec1bd3b9cba4a120d6b3799960bb794114ee57a1b9f02380092862f71cff1f  glisscart-cart-drawer.php
+15446edff27f209c1192afc20f93c6384d62143582b7f602bdd84d7ec3f53c5d  includes/ecommercecart-add-to-cart-notification.code-snippets.php
+bb144e4ca6fd1db7bb7dc43bf813bb1397f990ca87ac717a9cd0318a6633e038  includes/ecommercecart-core.code-snippets.php
+45c592f3a8ad29675278f860662e0a0d6b8c484cf06087f7a106c75b03361f76  readme.txt
+c6551d646279903e50a2dc38ba503b036b0ce09744baf4568f2b01a8b7ed522a  templates/glisscart-cart-drawer.json

@@ -1,0 +1,41 @@
+        /* =====================================================
+         * ECOMMERCECART CHECKOUT BUTTON
+         * ===================================================== */
+
+        .ecommercecart-cart-checkout-button .elementor-button-content-wrapper {
+            width: 100%;
+        }
+
+        .ecommercecart-cart-checkout-button .elementor-button-text {
+            width: 100%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            flex-wrap: nowrap;
+            white-space: nowrap;
+
+            gap: 10px;
+        }
+
+        .ecommercecart-checkout-label,
+        .ecommercecart-checkout-total {
+            color: #ffffff;
+            font-family: Poppins, sans-serif;
+            line-height: 1;
+            white-space: nowrap;
+        }
+
+        .ecommercecart-checkout-label {
+            font-size: 15px;
+            font-weight: 500;
+            transform: translateY(1px);
+        }
+
+        .ecommercecart-checkout-total {
+            font-size: 15px;
+            font-weight: 700;
+            transform: translateY(1px);
+        }
+    
